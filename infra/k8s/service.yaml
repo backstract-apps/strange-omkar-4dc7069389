@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: strange-omkar-4dc7069389-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: strange-omkar-4dc7069389
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
